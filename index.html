@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PlayerAI Support</title>
+  <meta name="description" content="Get help with PlayerAI Digital Signage CMS. Find FAQs, troubleshooting guides, contact options, and status updates." />
+  <meta property="og:title" content="PlayerAI Support" />
+  <meta property="og:description" content="FAQs, troubleshooting, and contact for PlayerAI Digital Signage CMS." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#111827" />
+  <style>
+    :root {
+      --bg: #0b1020;
+      --card: #111827;
+      --muted: #9ca3af;
+      --text: #e5e7eb;
+      --brand: #3b82f6;
+      --brand-2: #22d3ee;
+      --success: #10b981;
+      --danger: #ef4444;
+      --border: #1f2937;
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+      background: radial-gradient(1200px 800px at 10% 10%, rgba(34,197,94,.12), transparent 60%),
+                  radial-gradient(1000px 700px at 90% 20%, rgba(59,130,246,.12), transparent 60%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--brand); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container {
+      width: 100%;
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 24px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 16px 0 24px;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 700;
+      font-size: 20px;
+      letter-spacing: .3px;
+    }
+    .badge {
+      background: linear-gradient(135deg, var(--brand), var(--brand-2));
+      color: #001018;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 12px;
+    }
+    .hero {
+      background: rgba(17,24,39,.65);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(8px);
+    }
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: clamp(24px, 4vw, 34px);
+      line-height: 1.2;
+    }
+    .hero p {
+      color: var(--muted);
+      margin: 0;
+    }
+    .cta-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 22px;
+    }
+    .card {
+      background: rgba(17,24,39,.8);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+    }
+    .card h3 { margin: 0 0 8px; font-size: 18px; }
+    .muted { color: var(--muted); }
+    .btn {
+      display: inline-block;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #0f172a;
+      color: var(--text);
+      font-weight: 600;
+    }
+    .btn:hover { background: #111827; }
+    .btn.primary {
+      border: none;
+      background: linear-gradient(135deg, var(--brand), var(--brand-2));
+      color: #001018;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    @media (min-width: 900px){
+      .grid { grid-template-columns: 2fr 1fr; }
+    }
+    details {
+      background: #0c1224;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+    details + details { margin-top: 10px; }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+    }
+    footer {
+      margin: 32px 0 12px;
+      color: var(--muted);
+      font-size: 14px;
+      text-align: center;
+    }
+    .kbd {
+      background: #0b1020;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 2px 6px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+    }
+    .list-clean { list-style: none; margin: 0; padding: 0; }
+    .list-clean li { margin: 6px 0; }
+    .success { color: var(--success); }
+    .danger { color: var(--danger); }
+    .notice {
+      background: #07122b;
+      border: 1px dashed #1f2b4d;
+      padding: 12px;
+      border-radius: 12px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .small { font-size: 13px; }
+  </style>
+
+  <!-- Structured Data: FAQ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [{
+      "@type": "Question",
+      "name": "How do I add a screen to PlayerAI?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Install the PlayerAI app on your device, open it to see the pairing code, then log in to the CMS at app.theplayerai.com and enter the code under Screens → Add Screen."
+      }
+    },{
+      "@type": "Question",
+      "name": "Does content play offline?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Once content is downloaded to a device, it will continue to play offline until a new update is required."
+      }
+    },{
+      "@type": "Question",
+      "name": "How can I schedule playlists by time and day?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use CMS → Playlists to create a playlist, then assign it with a schedule by day, date range, or time windows."
+      }
+    },{
+      "@type": "Question",
+      "name": "Where can I see device health or status?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Go to CMS → Screens to view online/offline state, last check-in, app version, and storage details."
+      }
+    }]
+  }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-4l2.2 3.3a1 1 0 0 1-1.6 1.2L12 17l-2.6 3.5a1 1 0 0 1-1.6-1.2L10 16H6a2 2 0 0 1-2-2V6z" fill="currentColor"/>
+        </svg>
+        PlayerAI Support
+        <span class="badge">Digital Signage CMS</span>
+      </div>
+      <a class="btn" href="https://app.theplayerai.com/login" rel="noopener">Go to CMS</a>
+    </header>
+
+    <section class="hero">
+      <h1>How can we help?</h1>
+      <p>Get help with setup, device pairing, scheduling, troubleshooting, and account questions.</p>
+      <div class="cta-row">
+        <div class="card">
+          <h3>Contact Support</h3>
+          <p class="muted">Email us and we’ll get back within 1 business day.</p>
+          <p><a class="btn primary" href="mailto:support@theplayerai.com">support@theplayerai.com</a></p>
+          <p class="small">Hours: Mon–Fri, 9:00–18:00 PKT</p>
+        </div>
+        <div class="card">
+          <h3>System Status</h3>
+          <p class="muted">Check uptime and incidents for CMS and APIs.</p>
+          <p><a class="btn" href="https://status.theplayerai.com" rel="noopener">status.theplayerai.com</a></p>
+          <p class="small">Subscribe for updates via email or RSS.</p>
+        </div>
+        <div class="card">
+          <h3>Quick Links</h3>
+          <ul class="list-clean">
+            <li><a href="https://app.theplayerai.com/" rel="noopener">Homepage</a></li>
+            <li><a href="#faq">FAQs</a></li>
+            <li><a href="#troubleshooting">Troubleshooting</a></li>
+            <li><a href="playerai-privacy.html">Privacy Policy</a></li>
+            <li><a href="#data-deletion">Data Deletion</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <main class="grid" style="margin-top: 18px;">
+      <section>
+        <h2 id="troubleshooting">Troubleshooting</h2>
+        <div class="card">
+          <h3>Player not pairing</h3>
+          <ol class="small">
+            <li>Ensure the device is online and time is correct (auto time/timezone).</li>
+            <li>Restart the PlayerAI app and note the pairing code.</li>
+            <li>In CMS, go to <span class="kbd">Screens → Add Screen</span> and enter the code.</li>
+            <li>If still stuck, <a href="mailto:support@theplayerai.com">email support</a> with device model and logs.</li>
+          </ol>
+        </div>
+        <div class="card">
+          <h3>Content not updating</h3>
+          <ul class="small">
+            <li>Confirm the screen is <span class="success">Online</span> in CMS.</li>
+            <li>Check playlist assignment and schedule windows.</li>
+            <li>Verify media URLs are reachable (prefer <span class="kbd">https://</span>).</li>
+            <li>Clear app cache if storage is full, then pull to refresh in CMS.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Video won’t play</h3>
+          <ul class="small">
+            <li>Use H.264/AAC MP4 or HLS for widest device support.</li>
+            <li>Avoid unsupported codecs; transcode via FFmpeg if needed.</li>
+            <li>For YouTube/Vimeo embeds, ensure policies allow playback on digital signage.</li>
+          </ul>
+        </div>
+
+        <h2 id="faq" style="margin-top: 18px;">FAQs</h2>
+        <details class="card">
+          <summary>How do I add a screen to PlayerAI?</summary>
+          <p class="muted small">Install the PlayerAI app on your device, open it to see the pairing code, then log in to the CMS at <a href="https://app.theplayerai.com/login">app.theplayerai.com</a> and enter the code under <em>Screens → Add Screen</em>.</p>
+        </details>
+        <details class="card">
+          <summary>Does content play offline?</summary>
+          <p class="muted small">Yes. Once content is downloaded, the player continues to show it even if the internet drops. New content will sync when the connection returns.</p>
+        </details>
+        <details class="card">
+          <summary>Can I schedule content by time and day?</summary>
+          <p class="muted small">Yes, create a playlist in CMS and assign it with schedule windows (dates, days-of-week, and time ranges).</p>
+        </details>
+        <details class="card">
+          <summary>Where can I see device health or status?</summary>
+          <p class="muted small">Go to <em>Screens</em> in the CMS for online/offline status, last check-in, app version, and storage usage.</p>
+        </details>
+      </section>
+
+      <aside>
+        <div class="card notice">
+          <strong>Apple App Review</strong><br/>
+          Use this page as your support URL in App Store Connect. Include contact email, basic FAQs, troubleshooting, and links to privacy & data deletion.
+        </div>
+
+        <div class="card" id="privacy">
+          <h3>Privacy Policy</h3>
+          <p class="muted small">We respect your privacy. Read how we collect and use data.</p>
+          <p><a class="btn" href="playerai-privacy.html">View Privacy Policy</a></p>
+        </div>
+
+        <div class="card" id="data-deletion">
+          <h3>Request Data Deletion</h3>
+          <p class="muted small">To request account or data deletion, contact us from your registered email.</p>
+          <p><a class="btn" href="mailto:privacy@theplayerai.com?subject=Account%20Deletion%20Request&body=Please%20delete%20my%20PlayerAI%20account%20and%20associated%20data.%20Registered%20email:%20____">privacy@theplayerai.com</a></p>
+        </div>
+
+        <div class="card" id="contact">
+          <h3>Contact</h3>
+          <ul class="list-clean small">
+            <li>Email: <a href="mailto:support@theplayerai.com">support@theplayerai.com</a></li>
+            <li>Sales: <a href="mailto:sales@theplayerai.com">sales@theplayerai.com</a></li>
+            <li>Status: <a href="https://status.theplayerai.com">status.theplayerai.com</a></li>
+          </ul>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      © <span id="y"></span> PlayerAI. All rights reserved. &middot; <a href="playerai-privacy.html">Privacy</a> &middot; <a href="#data-deletion">Data Deletion</a>
+    </footer>
+  </div>
+
+  <script>
+    // Set current year
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
